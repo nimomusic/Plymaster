@@ -132,7 +132,7 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onSelectLanguage, t })
 
           {/* Additional Tool 1: AI Music Playground */}
           <a
-            href="https://www.plymaster.co.kr/?view=pop"
+            href="https://plymasterstudio.vercel.app/?view=pop"
             target="_blank"
             rel="noopener noreferrer"
             className="px-2.5 py-1 text-xs font-semibold rounded-lg bg-blue-50/80 hover:bg-blue-100 text-blue-700 hover:text-blue-800 transition-all flex items-center gap-1.5 border border-blue-200 whitespace-nowrap shrink-0"
@@ -359,7 +359,7 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onSelectLanguage, t })
             {t.nav.lyricsDownloader}
           </a>
           <a
-            href="https://www.plymaster.co.kr/?view=pop"
+            href="https://plymasterstudio.vercel.app/?view=pop"
             target="_blank"
             rel="noopener noreferrer"
             title={t.nav.playgroundTitle}
@@ -444,7 +444,7 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onSelectLanguage, t })
 
             <div className="pt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2">
               <a
-                href="https://www.plymaster.co.kr/?view=pop"
+                href="https://plymasterstudio.vercel.app/?view=pop"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={closeAllMenus}
